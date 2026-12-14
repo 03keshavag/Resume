@@ -12,6 +12,7 @@
             margin: 40px auto;
             max-width: 800px;
             padding: 0 20px;
+            overflow-wrap: break-word;
         }
         .head {
             display: flex;
@@ -22,18 +23,20 @@
         .head img {
             width: 100px;
             height: 100px;
+            flex-shrink: 0;
             border-radius: 50%;
             object-fit: cover;
             border: 2px solid #0c6e89;
             background-color: #e6f7ff;
         }
         .head h1 {
-            margin: 0 0 5px 0;
+            margin: 0 0 6px 0;
             font-size: 26px;
             color: #0c6e89;
         }
         .links {
             font-size: 14px;
+            line-height: 1.6;
         }
         .links a {
             color: #0000ff;
@@ -57,8 +60,14 @@
             margin: 0;
             text-align: justify;
         }
+        .table-responsive {
+            width: 100%;
+            overflow-x: auto;
+            -webkit-overflow-scrolling: touch;
+        }
         table {
             width: 100%;
+            min-width: 540px;
             border-collapse: collapse;
             margin: 10px 0;
         }
@@ -87,6 +96,47 @@
             margin: 5px 0 0 0;
             font-size: 14px;
             color: #333333;
+            text-align: left;
+        }
+
+        /* Tablet & Mobile Adjustments */
+        @media (max-width: 600px) {
+            body {
+                margin: 20px auto;
+                padding: 0 14px;
+            }
+            .head {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 12px;
+            }
+            .head img {
+                width: 84px;
+                height: 84px;
+            }
+            .head h1 {
+                font-size: 22px;
+            }
+            .links {
+                font-size: 13px;
+            }
+            h2 {
+                font-size: 18px;
+            }
+            p.summary {
+                text-align: left;
+                font-size: 14px;
+            }
+            li {
+                font-size: 14px;
+            }
+            th, td {
+                padding: 7px;
+                font-size: 13px;
+            }
+            hr {
+                margin: 16px 0;
+            }
         }
     </style>
 </head>
@@ -160,40 +210,42 @@
     <hr>
 
     <h2>Educational Qualification</h2>
-    <table>
-        <thead>
-            <tr>
-                <th>Degree / Class</th>
-                <th>Institution</th>
-                <th>Board / University</th>
-                <th>Score</th>
-                <th>Year</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>B.E. - Computer Science &amp; Engineering</td>
-                <td>Bangalore Institute of Technology, Bengaluru</td>
-                <td>VTU</td>
-                <td>9.82 CGPA</td>
-                <td>Expected 2028</td>
-            </tr>
-            <tr>
-                <td>Class XII</td>
-                <td>Sri Adichunchanagiri Independent PU College</td>
-                <td>Karnataka PU Board</td>
-                <td>98%</td>
-                <td>2022–2024</td>
-            </tr>
-            <tr>
-                <td>Class X</td>
-                <td>BGS Central School</td>
-                <td>CBSE</td>
-                <td>95.4%</td>
-                <td>2021–2022</td>
-            </tr>
-        </tbody>
-    </table>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>Degree / Class</th>
+                    <th>Institution</th>
+                    <th>Board / University</th>
+                    <th>Score</th>
+                    <th>Year</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B.E. - Computer Science &amp; Engineering</td>
+                    <td>Bangalore Institute of Technology, Bengaluru</td>
+                    <td>VTU</td>
+                    <td>9.82 CGPA</td>
+                    <td>Expected 2028</td>
+                </tr>
+                <tr>
+                    <td>Class XII</td>
+                    <td>Sri Adichunchanagiri Independent PU College</td>
+                    <td>Karnataka PU Board</td>
+                    <td>98%</td>
+                    <td>2022–2024</td>
+                </tr>
+                <tr>
+                    <td>Class X</td>
+                    <td>BGS Central School</td>
+                    <td>CBSE</td>
+                    <td>95.4%</td>
+                    <td>2021–2022</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
     <hr>
 </body>
 </html>
