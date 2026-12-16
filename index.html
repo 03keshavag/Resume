@@ -1,251 +1,443 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Resume - Keshava G</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            color: #000000;
-            line-height: 1.5;
-            margin: 40px auto;
-            max-width: 800px;
-            padding: 0 20px;
-            overflow-wrap: break-word;
-        }
-        .head {
-            display: flex;
-            align-items: center;
-            gap: 20px;
-            margin-bottom: 20px;
-        }
-        .head img {
-            width: 100px;
-            height: 100px;
-            flex-shrink: 0;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 2px solid #0c6e89;
-            background-color: #e6f7ff;
-        }
-        .head h1 {
-            margin: 0 0 6px 0;
-            font-size: 26px;
-            color: #0c6e89;
-        }
-        .links {
-            font-size: 14px;
-            line-height: 1.6;
-        }
-        .links a {
-            color: #0000ff;
-            text-decoration: none;
-        }
-        .links a:hover {
-            text-decoration: underline;
-        }
-        hr {
-            border: none;
-            border-top: 1px solid #000000;
-            margin: 20px 0;
-        }
-        h2 {
-            font-size: 20px;
-            margin: 20px 0 10px 0;
-            color: #0c6e89;
-        }
-        p.summary {
-            font-size: 14.5px;
-            margin: 0;
-            text-align: justify;
-        }
-        .table-responsive {
-            width: 100%;
-            overflow-x: auto;
-            -webkit-overflow-scrolling: touch;
-        }
-        table {
-            width: 100%;
-            min-width: 540px;
-            border-collapse: collapse;
-            margin: 10px 0;
-        }
-        th, td {
-            border: 1px solid #000000;
-            padding: 8px;
-            text-align: left;
-            font-size: 14px;
-        }
-        th {
-            background-color: #7fd9ff;
-            color: #000000;
-        }
-        ol, ul {
-            margin: 0;
-            padding-left: 20px;
-        }
-        li {
-            margin-bottom: 10px;
-            font-size: 15px;
-        }
-        b.highlight {
-            color: #084b5d;
-        }
-        .project-desc {
-            margin: 5px 0 0 0;
-            font-size: 14px;
-            color: #333333;
-            text-align: left;
-        }
-
-        /* Tablet & Mobile Adjustments */
-        @media (max-width: 600px) {
-            body {
-                margin: 20px auto;
-                padding: 0 14px;
-            }
-            .head {
-                flex-direction: column;
-                align-items: flex-start;
-                gap: 12px;
-            }
-            .head img {
-                width: 84px;
-                height: 84px;
-            }
-            .head h1 {
-                font-size: 22px;
-            }
-            .links {
-                font-size: 13px;
-            }
-            h2 {
-                font-size: 18px;
-            }
-            p.summary {
-                text-align: left;
-                font-size: 14px;
-            }
-            li {
-                font-size: 14px;
-            }
-            th, td {
-                padding: 7px;
-                font-size: 13px;
-            }
-            hr {
-                margin: 16px 0;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch {}
+  </script>
+  <title>Keshava G | Resume</title>
+  <meta name="description" content="Resume of Keshava G — Computer Science undergraduate and AI developer at Bangalore Institute of Technology, Bengaluru.">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
 </head>
 <body>
-    <div class="head">
-        <img src="pic.jpeg" alt="Keshava G" onerror="this.onerror=null; this.src='https://via.placeholder.com/100/7fd9ff/084b5d?text=Photo';">
-        <div>
-            <h1>KESHAVA G</h1>
-            <div class="links">
-                <span>Bengaluru, Karnataka, India</span> | 
-                <span>Phone: +91-9483095512</span> | 
-                <span>Email: <a href="mailto:keshavag294@gmail.com">keshavag294@gmail.com</a></span><br>
-                <a href="https://linkedin.com/in/keshava-g-047469329" target="_blank">LINKEDIN</a> | 
-                <a href="https://github.com/03keshavag" target="_blank">GITHUB</a>
-            </div>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">KG</span>
+        <span>Keshava G</span>
+        <span class="brand-sub">· CSE &amp; AI</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <span>Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html" aria-current="page">Resume</a></li>
+            <li><a href="biodata.html">Bio-data</a></li>
+          </ul>
+        </nav>
+
+        <button class="btn btn-sm btn-primary" type="button" data-print-trigger>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          <span>Print Resume</span>
+        </button>
+
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle>
+          <span class="theme-option-dark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="theme-option-light">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-main" tabindex="-1">
+    <!-- Hero / Header Summary -->
+    <section class="hero-card" aria-labelledby="resume-heading">
+      <div>
+        <p class="eyebrow">Computer Science &amp; Engineering · AI Developer</p>
+        <h1 id="resume-heading" class="hero-title">Keshava G</h1>
+        <p class="hero-subtitle">B.E. Computer Science &amp; Engineering · Bangalore Institute of Technology</p>
+
+        <p class="summary-text">
+          Computer Science undergraduate and AI developer with hands-on experience building AI-powered applications using Python, JavaScript, LLM APIs, and AI-assisted development tools. Experienced in prompt engineering, structured LLM outputs, API integration, and designing agentic AI workflows. Proficient in developing software prototypes using VS Code, GitHub, and AI coding assistants, with practical exposure to React, REST APIs, and computer vision. Strong foundation in Data Structures and Algorithms, Object-Oriented Programming, DBMS, and software engineering. Award-winning hackathon participant with experience delivering collaborative software projects under tight deadlines.
+        </p>
+
+        <ul class="contact-strip">
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+            <span>Bengaluru, Karnataka, India</span>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            <a href="tel:+919483095512">+91-9483095512</a>
+          </li>
+          <li>
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            <a href="mailto:keshavag294@gmail.com">keshavag294@gmail.com</a>
+          </li>
+          <li>
+            <a href="https://linkedin.com/in/keshava-g-047469329" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          </li>
+          <li>
+            <a href="https://github.com/03keshavag" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </li>
+        </ul>
+
+        <div class="hero-actions">
+          <button class="btn btn-primary" type="button" data-print-trigger>
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="6 9 6 2 18 2 18 9" />
+              <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+              <rect x="6" y="14" width="12" height="8" />
+            </svg>
+            <span>Print / Save as PDF</span>
+          </button>
+          <a class="btn" href="biodata.html">View Bio-data →</a>
         </div>
-    </div>
-    <hr>
+      </div>
 
-    <h2>Professional Summary</h2>
-    <p class="summary">
-        Computer Science undergraduate and AI developer with hands-on experience building AI-powered applications using Python, JavaScript, LLM APIs, and AI-assisted development tools. Experienced in prompt engineering, structured LLM outputs, API integration, and designing agentic AI workflows. Proficient in developing software prototypes using VS Code, GitHub, and AI coding assistants, with practical exposure to React, REST APIs, and computer vision. Strong foundation in Data Structures and Algorithms, Object-Oriented Programming, DBMS, and software engineering. Award-winning hackathon participant with experience delivering collaborative software projects under tight deadlines.
-    </p>
-    <hr>
+      <div class="profile-frame">
+        <img
+          class="profile-photo"
+          src="assets/pic.jpeg"
+          alt="Keshava G portrait"
+          width="172"
+          height="172"
+        >
+        <span class="status-badge">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>9.82 CGPA · VTU</span>
+        </span>
+      </div>
+    </section>
 
-    <h2>Achievements &amp; Hackathons</h2>
-    <ul>
-        <li><b class="highlight">3rd Place - Ambition 2.0:</b> Awarded for developing FRIDAY, an AI-powered personal voice assistant.</li>
-        <li><b class="highlight">3rd Place - NMIT SparkLab 2025:</b> Recognized for developing AbleVerse, an AI-powered accessibility solution.</li>
-        <li><b class="highlight">Finalist - 8th Mile Overnight Hackathon:</b> Developed and presented an innovative solution in a competitive 24-hour hackathon.</li>
-        <li><b class="highlight">Finalist - DevForge Yug:</b> Selected as a finalist for an innovative technology-based solution.</li>
-        <li><b class="highlight">Smart India Hackathon 2025 &amp; 2026 - Semifinalists:</b> Selected for the PPT presentation round in both editions.</li>
-        <li><b class="highlight">National-Level Hackathons:</b> Participated in multiple hackathons, collaborating in teams to develop AI-powered applications and software solutions.</li>
-    </ul>
-    <hr>
+    <!-- Selected Projects -->
+    <section class="section" aria-labelledby="projects-heading">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Engineering Portfolio</p>
+          <h2 id="projects-heading">Selected Projects</h2>
+        </div>
+      </div>
 
-    <h2>Selected Projects</h2>
-    <ul>
-        <li>
-            <b class="highlight">EduVision - AI-Powered Educational Video Generation Platform (4-member team):</b>
-            <p class="project-desc">AI-powered educational platform that converts learning topics into lessons, narrated content, visual explanations, and quizzes. Used Groq LLM APIs for content generation and developed videos using Python, Manim, and Remotion. Contributed to RAG architecture for context-aware content retrieval and improved factual accuracy while reducing LLM hallucinations.</p>
-        </li>
-        <li>
-            <b class="highlight">FRIDAY - AI-Powered Personal Voice Assistant (4-member team):</b>
-            <p class="project-desc">Intelligent desktop assistant supporting voice interaction, AI-powered responses, OCR, automation, and contextual information retrieval. Contributed to Python-based voice interaction and LLM API integrations using Speech Recognition, pyttsx3, Gemini, and OpenAI APIs, alongside OCR and desktop automation features.</p>
-        </li>
-        <li>
-            <b class="highlight">AbleVerse - AI-Powered Accessibility Platform (4-member team):</b>
-            <p class="project-desc">AI-enabled accessibility platform designed to improve digital accessibility through an intuitive and interactive user experience. Contributed to UI/UX design, React-based frontend development, and AI feature integration using Figma and JavaScript.</p>
-        </li>
-    </ul>
-    <hr>
+      <div class="project-grid">
+        <article class="card project-card">
+          <div class="project-meta">
+            <span class="project-index">01</span>
+            <span class="project-team">4-member team</span>
+          </div>
+          <h3>EduVision — AI-Powered Educational Video Generation Platform</h3>
+          <p class="project-desc">
+            AI-powered educational platform that converts learning topics into lessons, narrated content, visual explanations, and quizzes. Used Groq LLM APIs for content generation and developed videos using Python, Manim, and Remotion. Contributed to RAG architecture for context-aware content retrieval and improved factual accuracy while reducing LLM hallucinations.
+          </p>
+          <a class="project-link" href="https://github.com/03keshavag/Eduvision" target="_blank" rel="noopener noreferrer">
+            View EduVision Repository ↗
+          </a>
+        </article>
 
-    <h2>Technical Skills</h2>
-    <ol>
-        <li><b class="highlight">Programming:</b> Python, JavaScript, Java, SQL (Foundational)</li>
-        <li><b class="highlight">Frameworks &amp; Development:</b> HTML, CSS, Manim, Remotion, React, Flask</li>
-        <li><b class="highlight">Generative AI:</b> LLM APIs (Gemini, Groq, OpenAI), Prompt Engineering, LLM Inference, Structured Outputs, RAG Fundamentals, Embeddings, Vector Database Concepts</li>
-        <li><b class="highlight">APIs &amp; Integration:</b> REST APIs, JSON, API Integration, Speech Recognition</li>
-        <li><b class="highlight">AI-Assisted Development:</b> VS Code, Cline, AI-Assisted Coding Workflows, GitHub, Antigravity, Claude, Cursor</li>
-        <li><b class="highlight">Databases &amp; Tools:</b> MongoDB, Git, GitHub, Jupyter Notebook, PyCharm</li>
-        <li><b class="highlight">Core Concepts:</b> Data Structures and Algorithms, Object-Oriented Programming, DBMS, Operating Systems, Software Engineering</li>
-    </ol>
-    <hr>
+        <article class="card project-card">
+          <div class="project-meta">
+            <span class="project-index">02</span>
+            <span class="project-team">4-member team</span>
+          </div>
+          <h3>FRIDAY — AI-Powered Personal Voice Assistant</h3>
+          <p class="project-desc">
+            Intelligent desktop assistant supporting voice interaction, AI-powered responses, OCR, automation, and contextual information retrieval. Contributed to Python-based voice interaction and LLM API integrations using Speech Recognition, pyttsx3, Gemini, and OpenAI APIs, alongside OCR and desktop automation features.
+          </p>
+          <a class="project-link" href="https://github.com/03keshavag/FridayProject" target="_blank" rel="noopener noreferrer">
+            View FRIDAY Repository ↗
+          </a>
+        </article>
 
-    <h2>Certifications &amp; Learning</h2>
-    <ul>
-        <li><b class="highlight">Python for Data Science and Machine Learning Bootcamp:</b> Jose Portilla.</li>
-        <li><b class="highlight">Additional Certifications:</b> 2+ certificates from Udemy and Infosys Springboard.</li>
-    </ul>
-    <hr>
+        <article class="card project-card">
+          <div class="project-meta">
+            <span class="project-index">03</span>
+            <span class="project-team">4-member team</span>
+          </div>
+          <h3>AbleVerse — AI-Powered Accessibility Platform</h3>
+          <p class="project-desc">
+            AI-enabled accessibility platform designed to improve digital accessibility through an intuitive and interactive user experience. Contributed to UI/UX design, React-based frontend development, and AI feature integration using Figma and JavaScript.
+          </p>
+          <a class="project-link" href="https://github.com/03keshavag" target="_blank" rel="noopener noreferrer">
+            Explore GitHub Profile ↗
+          </a>
+        </article>
+      </div>
+    </section>
 
-    <h2>Educational Qualification</h2>
-    <div class="table-responsive">
-        <table>
-            <thead>
-                <tr>
-                    <th>Degree / Class</th>
-                    <th>Institution</th>
-                    <th>Board / University</th>
-                    <th>Score</th>
-                    <th>Year</th>
-                </tr>
-            </thead>
-            <tbody>
-                <tr>
-                    <td>B.E. - Computer Science &amp; Engineering</td>
-                    <td>Bangalore Institute of Technology, Bengaluru</td>
-                    <td>VTU</td>
-                    <td>9.82 CGPA</td>
-                    <td>Expected 2028</td>
-                </tr>
-                <tr>
-                    <td>Class XII</td>
-                    <td>Sri Adichunchanagiri Independent PU College</td>
-                    <td>Karnataka PU Board</td>
-                    <td>98%</td>
-                    <td>2022–2024</td>
-                </tr>
-                <tr>
-                    <td>Class X</td>
-                    <td>BGS Central School</td>
-                    <td>CBSE</td>
-                    <td>95.4%</td>
-                    <td>2021–2022</td>
-                </tr>
-            </tbody>
+    <!-- Technical Skills -->
+    <section class="section" aria-labelledby="skills-heading">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Capabilities &amp; Stack</p>
+          <h2 id="skills-heading">Technical Skills</h2>
+        </div>
+      </div>
+
+      <div class="skill-grid">
+        <article class="card skill-card">
+          <h3>Programming</h3>
+          <ul class="tag-list">
+            <li class="tag">Python</li>
+            <li class="tag">JavaScript</li>
+            <li class="tag">Java</li>
+            <li class="tag">SQL (Foundational)</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3>Frameworks &amp; Development</h3>
+          <ul class="tag-list">
+            <li class="tag">HTML</li>
+            <li class="tag">CSS</li>
+            <li class="tag">React</li>
+            <li class="tag">Flask</li>
+            <li class="tag">Manim</li>
+            <li class="tag">Remotion</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3>Generative AI</h3>
+          <ul class="tag-list">
+            <li class="tag">LLM APIs (Gemini, Groq, OpenAI)</li>
+            <li class="tag">Prompt Engineering</li>
+            <li class="tag">LLM Inference</li>
+            <li class="tag">Structured Outputs</li>
+            <li class="tag">RAG Fundamentals</li>
+            <li class="tag">Embeddings</li>
+            <li class="tag">Vector Database Concepts</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3>APIs &amp; Integration</h3>
+          <ul class="tag-list">
+            <li class="tag">REST APIs</li>
+            <li class="tag">JSON</li>
+            <li class="tag">API Integration</li>
+            <li class="tag">Speech Recognition</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3>AI-Assisted Development</h3>
+          <ul class="tag-list">
+            <li class="tag">VS Code</li>
+            <li class="tag">Cline</li>
+            <li class="tag">AI-Assisted Coding Workflows</li>
+            <li class="tag">GitHub</li>
+            <li class="tag">Antigravity</li>
+            <li class="tag">Claude</li>
+            <li class="tag">Cursor</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3>Databases &amp; Tools</h3>
+          <ul class="tag-list">
+            <li class="tag">MongoDB</li>
+            <li class="tag">Git</li>
+            <li class="tag">GitHub</li>
+            <li class="tag">Jupyter Notebook</li>
+            <li class="tag">PyCharm</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3>Core Concepts</h3>
+          <ul class="tag-list">
+            <li class="tag">Data Structures and Algorithms</li>
+            <li class="tag">Object-Oriented Programming</li>
+            <li class="tag">DBMS</li>
+            <li class="tag">Operating Systems</li>
+            <li class="tag">Software Engineering</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Achievements & Certifications -->
+    <section class="section split-grid" aria-label="Achievements and Certifications">
+      <div>
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Hackathons &amp; Recognition</p>
+            <h2 id="achievements-heading">Achievements &amp; Hackathons</h2>
+          </div>
+        </div>
+
+        <article class="card">
+          <ul class="achievement-list">
+            <li class="achievement-item">
+              <span class="rank-badge">3rd Place</span>
+              <div>
+                <span class="achievement-title">Ambition 2.0</span>
+                <p class="achievement-detail">Awarded for developing FRIDAY, an AI-powered personal voice assistant.</p>
+              </div>
+            </li>
+            <li class="achievement-item">
+              <span class="rank-badge">3rd Place</span>
+              <div>
+                <span class="achievement-title">NMIT SparkLab 2025</span>
+                <p class="achievement-detail">Recognized for developing AbleVerse, an AI-powered accessibility solution.</p>
+              </div>
+            </li>
+            <li class="achievement-item">
+              <span class="rank-badge">Finalist</span>
+              <div>
+                <span class="achievement-title">8th Mile Overnight Hackathon</span>
+                <p class="achievement-detail">Developed and presented an innovative solution in a competitive 24-hour hackathon.</p>
+              </div>
+            </li>
+            <li class="achievement-item">
+              <span class="rank-badge">Finalist</span>
+              <div>
+                <span class="achievement-title">DevForge Yug</span>
+                <p class="achievement-detail">Selected as a finalist for an innovative technology-based solution.</p>
+              </div>
+            </li>
+            <li class="achievement-item">
+              <span class="rank-badge">Semifinalist</span>
+              <div>
+                <span class="achievement-title">Smart India Hackathon 2025 &amp; 2026</span>
+                <p class="achievement-detail">Selected for the PPT presentation round in both editions.</p>
+              </div>
+            </li>
+            <li class="achievement-item">
+              <span class="rank-badge">Participant</span>
+              <div>
+                <span class="achievement-title">National-Level Hackathons</span>
+                <p class="achievement-detail">Participated in multiple hackathons, collaborating in teams to develop AI-powered applications and software solutions.</p>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </div>
+
+      <div>
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Continuous Learning</p>
+            <h2 id="certifications-heading">Certifications &amp; Learning</h2>
+          </div>
+        </div>
+
+        <article class="card">
+          <ul class="cert-list">
+            <li class="cert-item">
+              <span class="achievement-title">Python for Data Science and Machine Learning Bootcamp</span>
+              <p class="achievement-detail">Instructor: Jose Portilla</p>
+            </li>
+            <li class="cert-item">
+              <span class="achievement-title">Additional Certifications</span>
+              <p class="achievement-detail">2+ certificates from Udemy and Infosys Springboard.</p>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- Educational Qualification -->
+    <section class="section" aria-labelledby="education-heading">
+      <div class="section-header">
+        <div>
+          <p class="eyebrow">Academic Record</p>
+          <h2 id="education-heading">Educational Qualification</h2>
+        </div>
+      </div>
+
+      <div tabindex="0" role="region" aria-labelledby="edu-table-caption" class="table-wrapper">
+        <table class="edu-table">
+          <caption id="edu-table-caption">Academic qualifications from secondary school through undergraduate engineering</caption>
+          <thead>
+            <tr>
+              <th scope="col">Degree / Class</th>
+              <th scope="col">Institution</th>
+              <th scope="col">Board / University</th>
+              <th scope="col">Score</th>
+              <th scope="col">Year</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">B.E. - Computer Science &amp; Engineering</th>
+              <td data-label="Institution">Bangalore Institute of Technology, Bengaluru</td>
+              <td data-label="Board / University">VTU</td>
+              <td data-label="Score"><span class="score-pill">9.82 CGPA</span></td>
+              <td data-label="Year">Expected 2028</td>
+            </tr>
+            <tr>
+              <th scope="row">Class XII</th>
+              <td data-label="Institution">Sri Adichunchanagiri Independent PU College</td>
+              <td data-label="Board / University">Karnataka PU Board</td>
+              <td data-label="Score"><span class="score-pill">98%</span></td>
+              <td data-label="Year">2022–2024</td>
+            </tr>
+            <tr>
+              <th scope="row">Class X</th>
+              <td data-label="Institution">BGS Central School</td>
+              <td data-label="Board / University">CBSE</td>
+              <td data-label="Score"><span class="score-pill">95.4%</span></td>
+              <td data-label="Year">2021–2022</td>
+            </tr>
+          </tbody>
         </table>
+      </div>
+    </section>
+
+    <!-- Bottom Action Bar -->
+    <div class="action-bar no-print">
+      <p class="summary-text" style="margin: 0;">
+        Ready to export? Use Print / Save as PDF for an A4-formatted copy of this resume.
+      </p>
+      <div class="action-bar-group">
+        <button class="btn btn-primary" type="button" data-print-trigger>Print / Save Resume PDF</button>
+        <a class="btn" href="biodata.html">Open Bio-data →</a>
+      </div>
     </div>
-    <hr>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Keshava G · Bengaluru, India</span>
+      <a href="biodata.html">View Bio-data →</a>
+    </div>
+  </footer>
 </body>
 </html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <script>
+    try {
+      const savedScheme = localStorage.getItem("color-scheme");
+      if (savedScheme === "light" || savedScheme === "dark") {
+        document.querySelector('meta[name="color-scheme"]').content = savedScheme;
+      }
+    } catch {}
+  </script>
+  <title>Keshava G | Bio-data</title>
+  <meta name="description" content="Personal and academic bio-data of Keshava G — B.E. Computer Science & Engineering, Bangalore Institute of Technology, Bengaluru.">
+  <link rel="stylesheet" href="css/style.css">
+  <script defer src="js/script.js"></script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">KG</span>
+        <span>Keshava G</span>
+        <span class="brand-sub">· CSE &amp; AI</span>
+      </a>
+
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button
+            class="menu-button"
+            type="button"
+            popovertarget="site-menu"
+            popovertargetaction="toggle"
+            aria-controls="site-menu"
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <path d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <span>Menu</span>
+          </button>
+
+          <ul id="site-menu" class="site-menu" popover="auto">
+            <li><a href="index.html">Resume</a></li>
+            <li><a href="biodata.html" aria-current="page">Bio-data</a></li>
+          </ul>
+        </nav>
+
+        <button class="btn btn-sm btn-primary" type="button" data-print-trigger>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9" />
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+            <rect x="6" y="14" width="12" height="8" />
+          </svg>
+          <span>Print Bio-data</span>
+        </button>
+
+        <button class="icon-btn theme-toggle" type="button" data-theme-toggle>
+          <span class="theme-option-dark">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </svg>
+            <span class="visually-hidden">Switch to dark theme</span>
+          </span>
+          <span class="theme-option-light">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4" />
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41" />
+            </svg>
+            <span class="visually-hidden">Switch to light theme</span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" class="container page-main" tabindex="-1">
+    <div class="page-intro">
+      <div>
+        <p class="eyebrow">Personal &amp; Academic Dossier</p>
+        <h1>Bio-data</h1>
+        <p class="page-intro-sub">
+          Structured personal, educational, and technical profile of Keshava G, ready for viewing or A4 printing.
+        </p>
+      </div>
+      <div class="action-bar-group no-print">
+        <button class="btn" type="button" id="openBiodataEditor">Customize Optional Fields</button>
+        <button class="btn btn-primary" type="button" data-print-trigger>Print / Save PDF</button>
+      </div>
+    </div>
+
+    <div class="bio-layout">
+      <aside class="card bio-sidebar" aria-label="Profile Summary">
+        <img
+          class="bio-photo"
+          src="assets/pic.jpeg"
+          alt="Keshava G portrait"
+          width="132"
+          height="132"
+        >
+        <div>
+          <h2>Keshava G</h2>
+          <p class="bio-sidebar-role">B.E. Computer Science &amp; Engineering</p>
+        </div>
+
+        <ul class="bio-quick-meta">
+          <li><strong>Institution:</strong> Bangalore Institute of Technology, Bengaluru</li>
+          <li><strong>University:</strong> VTU · Expected 2028</li>
+          <li><strong>Current CGPA:</strong> 9.82</li>
+          <li><strong>Location:</strong> Bengaluru, Karnataka, India</li>
+          <li><strong>Phone:</strong> <a href="tel:+919483095512">+91-9483095512</a></li>
+          <li><strong>Email:</strong> <a href="mailto:keshavag294@gmail.com">keshavag294@gmail.com</a></li>
+        </ul>
+
+        <div class="action-bar-group no-print">
+          <a class="btn btn-sm" href="https://linkedin.com/in/keshava-g-047469329" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+          <a class="btn btn-sm" href="https://github.com/03keshavag" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        </div>
+      </aside>
+
+      <div class="bio-content">
+        <section class="card bio-card" aria-labelledby="personal-details-heading">
+          <h2 id="personal-details-heading">Personal &amp; Contact Details</h2>
+          <dl class="details-list">
+            <div>
+              <dt>Full Name</dt>
+              <dd>Keshava G</dd>
+            </div>
+            <div>
+              <dt>Current Location</dt>
+              <dd>Bengaluru, Karnataka, India</dd>
+            </div>
+            <div>
+              <dt>Phone Number</dt>
+              <dd>+91-9483095512</dd>
+            </div>
+            <div>
+              <dt>Email Address</dt>
+              <dd>keshavag294@gmail.com</dd>
+            </div>
+            <div>
+              <dt>LinkedIn</dt>
+              <dd><a href="https://linkedin.com/in/keshava-g-047469329" target="_blank" rel="noopener noreferrer">linkedin.com/in/keshava-g-047469329</a></dd>
+            </div>
+            <div>
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/03keshavag" target="_blank" rel="noopener noreferrer">github.com/03keshavag</a></dd>
+            </div>
+            <div data-optional-field="dob" data-empty="true">
+              <dt>Date of Birth</dt>
+              <dd class="optional-unset" data-field-value>Not specified (use Customize to add)</dd>
+            </div>
+            <div data-optional-field="gender" data-empty="true">
+              <dt>Gender</dt>
+              <dd class="optional-unset" data-field-value>Not specified (use Customize to add)</dd>
+            </div>
+            <div data-optional-field="nationality" data-empty="true">
+              <dt>Nationality</dt>
+              <dd class="optional-unset" data-field-value>Not specified (use Customize to add)</dd>
+            </div>
+            <div data-optional-field="languages" data-empty="true">
+              <dt>Languages Known</dt>
+              <dd class="optional-unset" data-field-value>Not specified (use Customize to add)</dd>
+            </div>
+            <div data-optional-field="fatherName" data-empty="true">
+              <dt>Father's Name</dt>
+              <dd class="optional-unset" data-field-value>Not specified (use Customize to add)</dd>
+            </div>
+            <div data-optional-field="motherName" data-empty="true">
+              <dt>Mother's Name</dt>
+              <dd class="optional-unset" data-field-value>Not specified (use Customize to add)</dd>
+            </div>
+            <div data-optional-field="address" data-empty="true">
+              <dt>Permanent Address</dt>
+              <dd class="optional-unset" data-field-value>Not specified (use Customize to add)</dd>
+            </div>
+            <div data-optional-field="hobbies" data-empty="true">
+              <dt>Interests &amp; Hobbies</dt>
+              <dd class="optional-unset" data-field-value>Not specified (use Customize to add)</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="card bio-card" aria-labelledby="edu-details-heading">
+          <h2 id="edu-details-heading">Educational Details</h2>
+          <dl class="details-list">
+            <div>
+              <dt>Undergraduate Degree</dt>
+              <dd>B.E. — Computer Science &amp; Engineering (Expected 2028)</dd>
+            </div>
+            <div>
+              <dt>College &amp; University</dt>
+              <dd>Bangalore Institute of Technology, Bengaluru (VTU)</dd>
+            </div>
+            <div>
+              <dt>Current CGPA</dt>
+              <dd>9.82 CGPA</dd>
+            </div>
+            <div>
+              <dt>Class XII (2022–2024)</dt>
+              <dd>98% — Sri Adichunchanagiri Independent PU College (Karnataka PU Board)</dd>
+            </div>
+            <div>
+              <dt>Class X (2021–2022)</dt>
+              <dd>95.4% — BGS Central School (CBSE)</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="card bio-card" aria-labelledby="skills-profile-heading">
+          <h2 id="skills-profile-heading">Technical Profile &amp; Strengths</h2>
+          <dl class="details-list">
+            <div>
+              <dt>Primary Focus</dt>
+              <dd>AI-Powered Applications, Generative AI, Prompt Engineering &amp; Agentic Workflows</dd>
+            </div>
+            <div>
+              <dt>Programming Languages</dt>
+              <dd>Python, JavaScript, Java, SQL (Foundational)</dd>
+            </div>
+            <div>
+              <dt>Frameworks &amp; Web</dt>
+              <dd>HTML, CSS, React, Flask, Manim, Remotion</dd>
+            </div>
+            <div>
+              <dt>LLM &amp; RAG Stack</dt>
+              <dd>Gemini, Groq, OpenAI APIs, Structured Outputs, RAG Fundamentals, Embeddings, Vector DB Concepts</dd>
+            </div>
+            <div>
+              <dt>Databases &amp; Tooling</dt>
+              <dd>MongoDB, Git, GitHub, VS Code, Cline, Antigravity, Claude, Cursor, Jupyter Notebook, PyCharm</dd>
+            </div>
+            <div>
+              <dt>Core CS &amp; Strengths</dt>
+              <dd>DSA, OOP, DBMS, OS, Software Engineering, Hackathon Prototyping &amp; Team Collaboration</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="card bio-card" aria-labelledby="honors-summary-heading">
+          <h2 id="honors-summary-heading">Key Honors &amp; Projects Summary</h2>
+          <dl class="details-list">
+            <div>
+              <dt>Hackathon Awards</dt>
+              <dd>3rd Place at Ambition 2.0 (FRIDAY) &amp; 3rd Place at NMIT SparkLab 2025 (AbleVerse)</dd>
+            </div>
+            <div>
+              <dt>National &amp; Finalist Selections</dt>
+              <dd>Smart India Hackathon 2025 &amp; 2026 Semifinalist; Finalist at 8th Mile &amp; DevForge Yug</dd>
+            </div>
+            <div>
+              <dt>Notable Projects</dt>
+              <dd>EduVision (AI Educational Video Platform), FRIDAY (Voice Assistant), AbleVerse (Accessibility Platform)</dd>
+            </div>
+            <div>
+              <dt>Certifications</dt>
+              <dd>Python for Data Science and ML Bootcamp (Jose Portilla), plus 2+ Udemy &amp; Infosys Springboard certificates</dd>
+            </div>
+          </dl>
+        </section>
+
+        <section class="card bio-card" aria-labelledby="declaration-heading">
+          <h2 id="declaration-heading">Declaration</h2>
+          <p class="summary-text" style="margin-block-end: 0;">
+            I hereby declare that all the personal, academic, and professional details furnished above are true and accurate to the best of my knowledge and belief.
+          </p>
+          <div class="signature-block">
+            <div>
+              <span class="signature-label">Place: Bengaluru, Karnataka, India</span>
+            </div>
+            <div>
+              <span class="signature-name">Keshava G</span>
+              <span class="signature-label">Signature</span>
+            </div>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <div class="action-bar no-print">
+      <p class="summary-text" style="margin: 0;">
+        Optional fields left blank are automatically omitted when you print or save as PDF.
+      </p>
+      <div class="action-bar-group">
+        <button class="btn btn-primary" type="button" data-print-trigger>Print / Save Bio-data PDF</button>
+        <a class="btn" href="index.html">← Back to Resume</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© <span id="year">2026</span> Keshava G · Bengaluru, India</span>
+      <a href="index.html">← Back to Resume</a>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialog for Optional Bio-data Fields -->
+  <dialog id="biodataDialog" class="custom-dialog" aria-labelledby="biodata-dialog-title">
+    <form method="dialog" id="biodataForm" class="dialog-inner">
+      <div class="dialog-header">
+        <div>
+          <p class="eyebrow">Local Browser Storage Only</p>
+          <h2 id="biodata-dialog-title">Customize Optional Bio-data Fields</h2>
+        </div>
+        <button class="icon-btn" type="button" id="closeBiodataDialog" aria-label="Close customization dialog">✕</button>
+      </div>
+
+      <p class="summary-text" style="margin: 0; font-size: 0.88rem;">
+        Fill in any additional personal details you want shown and printed on your bio-data. Saved locally in this browser.
+      </p>
+
+      <div class="dialog-grid">
+        <div class="field">
+          <label for="field-dob">Date of Birth</label>
+          <input id="field-dob" name="dob" type="text" placeholder="e.g. DD-MM-YYYY">
+        </div>
+        <div class="field">
+          <label for="field-gender">Gender</label>
+          <input id="field-gender" name="gender" type="text" placeholder="e.g. Male">
+        </div>
+        <div class="field">
+          <label for="field-nationality">Nationality</label>
+          <input id="field-nationality" name="nationality" type="text" placeholder="e.g. Indian">
+        </div>
+        <div class="field">
+          <label for="field-languages">Languages Known</label>
+          <input id="field-languages" name="languages" type="text" placeholder="e.g. English, Kannada, Hindi">
+        </div>
+        <div class="field">
+          <label for="field-fatherName">Father's Name</label>
+          <input id="field-fatherName" name="fatherName" type="text" placeholder="Optional">
+        </div>
+        <div class="field">
+          <label for="field-motherName">Mother's Name</label>
+          <input id="field-motherName" name="motherName" type="text" placeholder="Optional">
+        </div>
+        <div class="field field-full">
+          <label for="field-address">Permanent Address</label>
+          <input id="field-address" name="address" type="text" placeholder="Optional">
+        </div>
+        <div class="field field-full">
+          <label for="field-hobbies">Interests &amp; Hobbies</label>
+          <input id="field-hobbies" name="hobbies" type="text" placeholder="e.g. Hackathons, AI Research, Reading">
+        </div>
+      </div>
+
+      <div class="dialog-footer">
+        <button class="btn btn-sm" type="button" id="resetBiodataFields">Clear Optional</button>
+        <button class="btn btn-sm" type="button" id="cancelBiodataDialog">Cancel</button>
+        <button class="btn btn-sm btn-primary" type="submit">Save Details</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>
